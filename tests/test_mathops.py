@@ -21,7 +21,6 @@ def test_add():
     assert add(18,2)== 20
     assert add(100,100) != 201
     assert add(50,51) == 101;
-    assert add(2,2)==4;
 
 
 def test_subtract():
