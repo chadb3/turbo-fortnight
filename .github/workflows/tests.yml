@@ -5,7 +5,7 @@ name: Tests
 # someone pushes a commit or opens/updates a pull request against main.
 on:
   push:
-    branches: [main,mult-test]
+    branches: [main,mult-tests]
   pull_request:
     branches: [main]
 
