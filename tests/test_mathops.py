@@ -34,7 +34,16 @@ def test_multiply():
     assert multiply(4, 5) == 20
     assert multiply(-3, 3) == -9
     assert multiply(0, 100) == 0
+    assert multiply(0,0)==0;
+    assert multiply(1,1)==1;
+    assert multiply(2,2)==4;
+    assert multiply(3,3)==9;
+    assert multiply(4,4)==16;
     assert multiply(5,5) ==25;
+    assert multiply(6,6)==36;
+    assert multiply(7,7)==49;
+    assert multiply(8,8)==64;
+    assert multiply(9,9)==81;
 
 
 def test_divide():
